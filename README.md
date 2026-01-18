@@ -1,4 +1,4 @@
-## Hi there 👋
+## I'm currently working at Launtel as Head of Finance, whilst completing my Masters of Professional Accounting with a view to becoming a forensic accountant.
 
 <!--
 **Michael-Flint/Michael-Flint** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
